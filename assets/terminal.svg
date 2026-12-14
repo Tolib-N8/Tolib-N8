@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="tolib@dushanbe terminal: whoami — Tolib, Python and full-stack developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="dev@glorious terminal: whoami — Glorious Dev Studio, Python and full-stack developer">
   <defs>
     <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#22d3ee"/>
@@ -52,41 +52,41 @@
   <circle cx="34" cy="25" r="6.5" fill="#f87171"/>
   <circle cx="56" cy="25" r="6.5" fill="#fbbf24"/>
   <circle cx="78" cy="25" r="6.5" fill="#34d399"/>
-  <text x="500" y="30" text-anchor="middle" class="mono" style="font-size:14px" fill="#64748b">tolib@dushanbe: ~ — zsh</text>
+  <text x="500" y="30" text-anchor="middle" class="mono" style="font-size:14px" fill="#64748b">dev@glorious: ~ — zsh</text>
 
   <!-- 1: whoami -->
   <g clip-path="url(#t1)" class="mono">
-    <text x="30" y="84"><tspan class="user">tolib@dushanbe</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ whoami</tspan></text>
+    <text x="30" y="84"><tspan class="user">dev@glorious</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ whoami</tspan></text>
   </g>
   <g class="mono" opacity="0">
     <set attributeName="opacity" to="1" begin="1.5s" fill="freeze"/>
-    <text x="30" y="112"><tspan class="hl" filter="url(#glow)">Tolib</tspan><tspan class="out"> — Python &amp; full-stack developer · Dushanbe, Tajikistan</tspan></text>
+    <text x="30" y="112"><tspan class="hl" filter="url(#glow)">Glorious Dev Studio</tspan><tspan class="out"> — Python &amp; full-stack developer</tspan></text>
   </g>
 
   <!-- 2: focus -->
   <g clip-path="url(#t2)" class="mono">
-    <text x="30" y="152"><tspan class="user">tolib@dushanbe</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ cat focus.txt</tspan></text>
+    <text x="30" y="152"><tspan class="user">dev@glorious</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ cat focus.txt</tspan></text>
   </g>
   <g class="mono" opacity="0">
     <set attributeName="opacity" to="1" begin="3.2s" fill="freeze"/>
-    <text x="30" y="180" class="out">AI integrations · automation · Linux desktop hacking · payment kiosks &amp; hardware</text>
+    <text x="30" y="180" class="out">backends &amp; APIs · hardware integrations · Telegram &amp; AI assistants · Linux desktop</text>
   </g>
 
   <!-- 3: stack -->
   <g clip-path="url(#t3)" class="mono">
-    <text x="30" y="220"><tspan class="user">tolib@dushanbe</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ ls ~/stack</tspan></text>
+    <text x="30" y="220"><tspan class="user">dev@glorious</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ ls ~/stack</tspan></text>
   </g>
   <g class="mono" opacity="0">
     <set attributeName="opacity" to="1" begin="5.0s" fill="freeze"/>
-    <text x="30" y="248"><tspan class="hl">python/</tspan><tspan class="out">  </tspan><tspan class="pink">typescript/</tspan><tspan class="out">  </tspan><tspan class="hl">flutter/</tspan><tspan class="out">  </tspan><tspan class="pink">c++/</tspan><tspan class="out">  </tspan><tspan class="hl">qt/</tspan><tspan class="out">  </tspan><tspan class="pink">docker/</tspan><tspan class="out">  </tspan><tspan class="hl">arch+hyprland/</tspan></text>
+    <text x="30" y="248"><tspan class="hl">python/</tspan><tspan class="out">  </tspan><tspan class="pink">fastapi/</tspan><tspan class="out">  </tspan><tspan class="hl">typescript/</tspan><tspan class="out">  </tspan><tspan class="pink">next.js/</tspan><tspan class="out">  </tspan><tspan class="hl">postgres/</tspan><tspan class="out">  </tspan><tspan class="pink">docker/</tspan><tspan class="out">  </tspan><tspan class="hl">c++/</tspan><tspan class="out">  </tspan><tspan class="pink">arch+hyprland/</tspan></text>
   </g>
 
   <!-- 4: prompt with cursor -->
   <g clip-path="url(#t4)" class="mono">
-    <text x="30" y="290"><tspan class="user">tolib@dushanbe</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ ./build --next-idea</tspan></text>
+    <text x="30" y="290"><tspan class="user">dev@glorious</tspan><tspan class="cmd">:</tspan><tspan class="path">~</tspan><tspan class="cmd">$ ./build --next-idea</tspan></text>
   </g>
   <g opacity="0">
     <set attributeName="opacity" to="1" begin="6.5s" fill="freeze"/>
-    <rect x="422" y="276" width="10" height="19" class="cursor"/>
+    <rect x="402" y="276" width="10" height="19" class="cursor"/>
   </g>
 </svg>

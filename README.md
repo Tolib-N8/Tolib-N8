@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/terminal.svg" width="100%" alt="tolib@dushanbe:~$ whoami — Tolib, Python & full-stack developer">
+<img src="assets/terminal.svg" width="100%" alt="dev@glorious:~$ whoami — Glorious Dev Studio, Python & full-stack developer">
 
 <br>
 
@@ -13,15 +13,15 @@
 <br>
 
 ```python
-class Tolib:
-    location = "Dushanbe, Tajikistan"
+class GloriousDev:
     role     = "Python & full-stack developer"
     daily_os = "Arch Linux + Hyprland"
 
     builds   = [
-        "payment kiosks talking to real hardware",   # bill acceptors, access control
-        "AI assistants that live in Telegram and on the desktop",
-        "Linux desktop tools that make Arch feel like home",
+        "backends and APIs that run 24/7",
+        "software that talks to real hardware",   # cameras, barriers, payment devices
+        "Telegram bots and AI assistants",
+        "Linux desktop tools",
     ]
 
     def motto(self):
@@ -30,150 +30,78 @@ class Tolib:
 
 ## `$ ls ~/stack`
 
-<p>
-  <img src="https://img.shields.io/badge/Python-05070f?style=for-the-badge&logo=python&logoColor=22d3ee">
-  <img src="https://img.shields.io/badge/FastAPI-05070f?style=for-the-badge&logo=fastapi&logoColor=34d399">
-  <img src="https://img.shields.io/badge/TypeScript-05070f?style=for-the-badge&logo=typescript&logoColor=60a5fa">
-  <img src="https://img.shields.io/badge/Next.js-05070f?style=for-the-badge&logo=nextdotjs&logoColor=e2e8f0">
-  <img src="https://img.shields.io/badge/Flutter-05070f?style=for-the-badge&logo=flutter&logoColor=22d3ee">
-  <img src="https://img.shields.io/badge/C++-05070f?style=for-the-badge&logo=cplusplus&logoColor=8b5cf6">
-  <img src="https://img.shields.io/badge/OpenGL-05070f?style=for-the-badge&logo=opengl&logoColor=f472b6">
-  <img src="https://img.shields.io/badge/Qt%20%2F%20QML-05070f?style=for-the-badge&logo=qt&logoColor=34d399">
-  <br>
-  <img src="https://img.shields.io/badge/PostgreSQL-05070f?style=for-the-badge&logo=postgresql&logoColor=60a5fa">
-  <img src="https://img.shields.io/badge/Docker-05070f?style=for-the-badge&logo=docker&logoColor=22d3ee">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-05070f?style=for-the-badge&logo=githubactions&logoColor=e2e8f0">
-  <img src="https://img.shields.io/badge/Arch%20Linux-05070f?style=for-the-badge&logo=archlinux&logoColor=22d3ee">
-  <img src="https://img.shields.io/badge/Hyprland-05070f?style=for-the-badge&logo=hyprland&logoColor=8b5cf6">
-  <img src="https://img.shields.io/badge/Telegram%20API-05070f?style=for-the-badge&logo=telegram&logoColor=22d3ee">
-  <img src="https://img.shields.io/badge/Claude-05070f?style=for-the-badge&logo=claude&logoColor=f472b6">
-</p>
-
-## `$ ls ~/projects --public`
-
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### 🏝️ [Open Agent Island](https://github.com/Tolib-N8/Dynamic-island-for-arch)
-macOS-style morphing notch for Hyprland — three floating islands, media, notifications, dashboards and **live Claude Code agent status with Allow / Deny right from the notch**.
-
-`QML` `Quickshell` `Hyprland`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [Telegram AI Assistant](https://github.com/Tolib-N8/Telegram-Ai-Assistant)
-Personal assistant for MTProto accounts: AI auto-replies, anti-scam, unsafe-file blocking, multi-account supervisor and a live FastAPI dashboard with passkey login.
-
-`Python` `FastAPI` `Telethon` `WebAuthn`
-
+<td width="170"><b>Backend</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-05070f?style=for-the-badge&logo=python&logoColor=22d3ee">
+<img src="https://img.shields.io/badge/FastAPI-05070f?style=for-the-badge&logo=fastapi&logoColor=34d399">
+<img src="https://img.shields.io/badge/SQLAlchemy-05070f?style=for-the-badge&logo=sqlalchemy&logoColor=f472b6">
+<img src="https://img.shields.io/badge/Pydantic-05070f?style=for-the-badge&logo=pydantic&logoColor=8b5cf6">
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 🎓 [englishbot](https://github.com/Tolib-N8/englishbot-by-claude)
-Self-hosted English tutor powered by Claude — runs on your own machine, keeps your conversations, level, flashcards and vocabulary private.
-
-`Python` `Claude`
-
-</td>
-<td valign="top">
-
-### 🎙️ [Code — voice assistant](https://github.com/Tolib-N8/code-assistent)
-Voice-activated AI assistant in a desktop overlay: speak a command, hear the answer. Reasoning by opencode.
-
-`Python` `Speech` `AI`
-
+<td><b>Frontend & mobile</b></td>
+<td>
+<img src="https://img.shields.io/badge/TypeScript-05070f?style=for-the-badge&logo=typescript&logoColor=60a5fa">
+<img src="https://img.shields.io/badge/React-05070f?style=for-the-badge&logo=react&logoColor=22d3ee">
+<img src="https://img.shields.io/badge/Next.js-05070f?style=for-the-badge&logo=nextdotjs&logoColor=e2e8f0">
+<img src="https://img.shields.io/badge/Flutter-05070f?style=for-the-badge&logo=flutter&logoColor=60a5fa">
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 🧊 [SpectraEngine](https://github.com/Tolib-N8/SpectraEngine)
-3D graphics engine from scratch — own rendering pipeline, custom GLSL shaders, cross-platform CMake build.
-
-`C++` `OpenGL` `GLSL`
-
-</td>
-<td valign="top">
-
-### 🔘 [ActivSpot](https://github.com/Tolib-N8/my-hyprland-setup)
-Dynamic island for Hyprland that switches content by system state — shared after the Reddit community asked for it.
-
-`QML` `Hyprland`
-
+<td><b>Data</b></td>
+<td>
+<img src="https://img.shields.io/badge/PostgreSQL-05070f?style=for-the-badge&logo=postgresql&logoColor=60a5fa">
+<img src="https://img.shields.io/badge/Redis-05070f?style=for-the-badge&logo=redis&logoColor=f472b6">
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 📱 [iPhone → Arch notifications](https://github.com/Tolib-N8/iphone-connect)
-Daemon that receives iPhone notifications over Bluetooth LE (Apple ANCS) and shows them as Linux desktop notifications.
-
-`Python` `BlueZ` `BLE`
-
-</td>
-<td valign="top">
-
-### 🪟 [KDE Show Desktop](https://github.com/Tolib-N8/kde-show-desk-animation)
-macOS-style Show Desktop for Plasma 6: click the empty desktop — windows scatter to the screen edges and fly back.
-
-`C++` `KWin` `JavaScript`
-
+<td><b>DevOps</b></td>
+<td>
+<img src="https://img.shields.io/badge/Docker-05070f?style=for-the-badge&logo=docker&logoColor=22d3ee">
+<img src="https://img.shields.io/badge/Nginx-05070f?style=for-the-badge&logo=nginx&logoColor=34d399">
+<img src="https://img.shields.io/badge/GitHub%20Actions-05070f?style=for-the-badge&logo=githubactions&logoColor=e2e8f0">
+<img src="https://img.shields.io/badge/Tailscale-05070f?style=for-the-badge&logo=tailscale&logoColor=e2e8f0">
+<img src="https://img.shields.io/badge/Linux-05070f?style=for-the-badge&logo=linux&logoColor=fbbf24">
 </td>
 </tr>
 <tr>
-<td valign="top">
-
-### 💸 [FinancePro](https://github.com/Tolib-N8/FinancePro)
-Personal finance app — Flutter frontend, Python backend, Docker, CI/CD with automated releases.
-
-`Flutter` `Python` `Docker`
-
+<td><b>Integrations</b></td>
+<td>
+<img src="https://img.shields.io/badge/IP%20cameras%20%26%20ANPR-05070f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMmQzZWUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTYuNzUgMTJoMy42MzJhMSAxIDAgMCAxIC44OTQgMS40NDdsLTIuMDM0IDQuMDY5YTEgMSAwIDAgMS0xLjcwOC4xMzRsLTIuMTI0LTIuOTciLz48cGF0aCBkPSJNMTcuMTA2IDkuMDUzYTEgMSAwIDAgMSAuNDQ3IDEuMzQxbC0zLjEwNiA2LjIxMWExIDEgMCAwIDEtMS4zNDIuNDQ3TDMuNjEgMTIuM2EyLjkyIDIuOTIgMCAwIDEtMS4zLTMuOTFMMy42OSA1LjZhMi45MiAyLjkyIDAgMCAxIDMuOTIwLTEuM3oiLz48cGF0aCBkPSJNMiAxOWgzLjc2YTIgMiAwIDAgMCAxLjgtMS4xTDkgMTUiLz48cGF0aCBkPSJNMiAyMXYtNCIvPjxwYXRoIGQ9Ik03IDloLjAxIi8%2BPC9zdmc%2B">
+<img src="https://img.shields.io/badge/QR%20payments-05070f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiNmNDcyYjYiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB3aWR0aD0iNSIgaGVpZ2h0PSI1IiB4PSIzIiB5PSIzIiByeD0iMSIvPjxyZWN0IHdpZHRoPSI1IiBoZWlnaHQ9IjUiIHg9IjE2IiB5PSIzIiByeD0iMSIvPjxyZWN0IHdpZHRoPSI1IiBoZWlnaHQ9IjUiIHg9IjMiIHk9IjE2IiByeD0iMSIvPjxwYXRoIGQ9Ik0yMSAxNmgtM2EyIDIgMCAwIDAtMiAydjMiLz48cGF0aCBkPSJNMjEgMjF2LjAxIi8%2BPHBhdGggZD0iTTEyIDd2M2EyIDIgMCAwIDEtMiAySDciLz48cGF0aCBkPSJNMyAxMmguMDEiLz48cGF0aCBkPSJNMTIgM2guMDEiLz48cGF0aCBkPSJNMTIgMTZ2LjAxIi8%2BPHBhdGggZD0iTTE2IDEyaDEiLz48cGF0aCBkPSJNMjEgMTJ2LjAxIi8%2BPHBhdGggZD0iTTEyIDIxdi0xIi8%2BPC9zdmc%2B">
+<img src="https://img.shields.io/badge/Telegram%20API-05070f?style=for-the-badge&logo=telegram&logoColor=22d3ee">
+<img src="https://img.shields.io/badge/Bluetooth%20LE-05070f?style=for-the-badge&logo=bluetooth&logoColor=60a5fa">
 </td>
-<td valign="top">
-
-### 🧠 [Vocabulary](https://github.com/Tolib-N8/vocabulary)
-Spaced-repetition word trainer (FSRS): flashcards, spelling drills and shadowing with speech recognition — in the browser and on iPhone.
-
-`TypeScript` `FSRS`
-
+</tr>
+<tr>
+<td><b>Systems & graphics</b></td>
+<td>
+<img src="https://img.shields.io/badge/C++-05070f?style=for-the-badge&logo=cplusplus&logoColor=8b5cf6">
+<img src="https://img.shields.io/badge/OpenGL-05070f?style=for-the-badge&logo=opengl&logoColor=f472b6">
+<img src="https://img.shields.io/badge/Qt%20%2F%20QML-05070f?style=for-the-badge&logo=qt&logoColor=34d399">
+</td>
+</tr>
+<tr>
+<td><b>Desktop & AI</b></td>
+<td>
+<img src="https://img.shields.io/badge/Arch%20Linux-05070f?style=for-the-badge&logo=archlinux&logoColor=22d3ee">
+<img src="https://img.shields.io/badge/Hyprland-05070f?style=for-the-badge&logo=hyprland&logoColor=8b5cf6">
+<img src="https://img.shields.io/badge/Claude%20Code-05070f?style=for-the-badge&logo=claude&logoColor=f472b6">
 </td>
 </tr>
 </table>
-
-<details>
-<summary><b>More:</b> OpenCore EFI for HP ProBook 440 G4 · Liquid-glass converter</summary>
-<br>
-
-- [**OpenCore EFI for HP ProBook 440 G4**](https://github.com/Tolib-N8/opencore-efi-for-hp-probook-440-g4) — Hackintosh bootloader: custom ACPI patches and kexts for macOS on PC hardware.
-- [**Converter**](https://github.com/Tolib-N8/Converter) — cross-platform unit / currency converter with a liquid-glass UI in Flutter.
-
-</details>
-
-## `$ ls ~/projects --private`
-
-> Private repositories — the code is closed, but here is what they do.
-
-| | |
-|---|---|
-| 🏢 **Utility payments control for a residential complex** | SMS reminders, automatic Face ID & parking-barrier restrictions on Hikvision for overdue accounts, cash-accepting Windows kiosks (CCNET bill acceptor), bilingual admin panel |
-| 🍔 **Food delivery platform** | customer app, courier app and restaurant admin panel — delivery from any restaurant across Tajikistan |
-| 💼 **Job search platform** | job board for Tajikistan without the noise |
-| 🅿️ **Parking management system** | parking operations and access |
 
 ## `$ git log --graph`
 
 <div align="center">
 
-<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Contributions">
 <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="GitHub stats">
-<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most used languages">
+<img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" alt="Top languages by repo">
 
-<img src="https://raw.githubusercontent.com/Tolib-N8/Tolib-N8/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph">
+<img src="https://raw.githubusercontent.com/Tolib-N8/Tolib-N8/output/github-snake-dark.svg" width="100%" alt="Snake eating the contribution graph">
 
 </div>
 
-<div align="center"><sub><code>tolib@dushanbe:~$ exit</code> — thanks for stopping by ✦</sub></div>
+<div align="center"><sub><code>dev@glorious:~$ exit</code> — thanks for stopping by ✦</sub></div>
